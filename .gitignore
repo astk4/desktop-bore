@@ -110,3 +110,9 @@ InitTestScene*.unity*
 
 # Tutorial info
 */[Aa]ssets/TutorialInfo/
+
+# Text in game
+*/Assets/TextMesh Pro/
+
+# Asset sources
+*/Assets/unity-chan!/
