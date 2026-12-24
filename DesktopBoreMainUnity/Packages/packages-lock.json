@@ -199,6 +199,13 @@
       },
       "url": "https://packages.unity.com"
     },
+    "ezhex1991.ezsoftbone": {
+      "version": "https://github.com/EZhex1991/EZSoftBone.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "0e022458ace66bc6cf92b81cb4b5b1969188e3a1"
+    },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
       "depth": 0,
