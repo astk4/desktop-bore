@@ -116,3 +116,6 @@ InitTestScene*.unity*
 
 # Asset sources
 */Assets/unity-chan!/
+
+# Compiled binaries
+*/[Bb]in/
